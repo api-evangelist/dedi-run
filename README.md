@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Dedi is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://dedi.run/
+Dedi provides instant web‑socket game rooms and dedicated virtual machines that developers can launch via a simple link. Users can upload web‑game builds (Godot, Unity WebGL, HTML5) for free 7‑day hosting, or run paid Instant rooms at $0.03 per hour and dedicated VMs from $0.12 per hour. The platform offers a plain HTTP API, an MCP endpoint for AI agents, and integrates with GitHub, Google and email sign‑in. It targets game developers and AI agents needing on‑demand, pay‑as‑you‑go game hosting.
+
+**Areas:** Company · GameHosting · InstantRooms · DedicatedVMs · API
+
+## Dedi on APIs.io
+
+Everything profiled for Dedi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dedi-run/](https://apis.io/providers/dedi-run/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [Dedi Account API](https://apis.io/apis/dedi-run/dedi-run-account-api/) — Signed-in account, prepaid credits
+- [Dedi Agent API](https://apis.io/apis/dedi-run/dedi-run-agent-api/) — No account, x402 USDC payments
+- [Dedi Public API](https://apis.io/apis/dedi-run/dedi-run-public-api/) — The public API from Dedi, for public.
+- [Dedi Sign In API](https://apis.io/apis/dedi-run/dedi-run-sign-in-api/) — Browser pairing for a person
+- [Dedi Web builds API](https://apis.io/apis/dedi-run/dedi-run-web-builds-api/) — Host static web game builds (Godot, Unity WebGL, HTML5) at <id>-play.dedi.games. Free 7 day links, 3 live builds per account, 10 uploads a day. Reference…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Dedi Agentic Access](https://apis.io/agentic-access/dedi-run/dedi-run-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [AgentServer](https://apis.io/schemas/dedi-run/dedi-run-agent-server/)
+- [Quote](https://apis.io/schemas/dedi-run/dedi-run-quote/)
+- [Resources](https://apis.io/schemas/dedi-run/dedi-run-resources/)
+- [WebBuild](https://apis.io/schemas/dedi-run/dedi-run-web-build/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Dedi Run Context](https://apis.io/jsonld/dedi-run/dedi-run-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Dedi API Rules](https://apis.io/rules/dedi-run/dedi-run-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Dedi Authentication](https://apis.io/security/dedi-run/dedi-run-authentication/)
+- [Dedi Domain Security](https://apis.io/security/dedi-run/dedi-run-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Dedi Plans Pricing](https://apis.io/plans/dedi-run/dedi-run-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://dedi.run/)
+- [Getting started](https://dedi.run/docs/)
+- [API reference](https://dedi.run/llms.txt)
+- [Pricing](https://dedi.run/pricing/)
+- [Terms of service](https://dedi.run/terms/)
+- [Privacy policy](https://dedi.run/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 53.7** — developing · rubric 0.43.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 65.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 45.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 49.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 18.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dedi-run/](https://apis.io/providers/dedi-run/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Dedi: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/dedi-run/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
